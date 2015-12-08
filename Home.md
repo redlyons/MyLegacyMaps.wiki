@@ -11,3 +11,6 @@ Welcome to the MyLegacyMaps wiki!
   Reference:
   https://azure.microsoft.com/en-us/documentation/articles/storage-use-emulator/
   See "Start and initialize the storage emulator" section for how to launch emulator after install.
+
+
+**Build Steps**  Coming Soon
