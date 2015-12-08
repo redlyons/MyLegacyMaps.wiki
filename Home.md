@@ -14,3 +14,9 @@ Welcome to the MyLegacyMaps wiki!
 
 
 **Build Steps**  Coming Soon
+1. Download Source code to your local drive (ex C:\WebSites\MyLegacyMaps)
+2. You need to copy the MLM_AppSettings.config file to one directory above the MyLegacyMaps.sln  (which I will provide out of band as its intentionally kept out of source control) to (ex: C:\WebSites\MLM_AppSettings.config)
+3. Install the Azure Storage Emulator and open it from the command line.
+4. Open the sln file from Visual Studio. (C:\WebSites\MyLegacyMaps\MyLegacyMaps.sln)
+5. Build the solution.
+6. If all goes well you should be able to run it from VS and have the site open in a browser.
