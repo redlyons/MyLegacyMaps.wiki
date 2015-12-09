@@ -3,7 +3,7 @@ Welcome to the MyLegacyMaps wiki!
 **Build Environment**
 * **IDE:** Visual Studio Premium 2013 - Version 12.0.311.01.00  Update 4
 
-**Build Steps**  Coming Soon
+**Build Steps**
 * 1.  Download Source code to your local drive (ex C:\WebSites\MyLegacyMaps)
 * 2. You need to copy the MLM_AppSettings.config file to one directory above the MyLegacyMaps.sln 
      (ex: C:\WebSites\MLM_AppSettings.config) - this file is not in source control
